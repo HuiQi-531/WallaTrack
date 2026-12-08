@@ -1,3 +1,13 @@
+## About this fork
+
+This is a fork of a team prototype built for the Westpac Innovation and Coding Competition (Nov 2026). Original repo: https://github.com/Shoxys/WallaTrack
+
+**My role (Hui Qi Ang):** front-end development and manual QA testing of the core user flows (set goal, goal timeline, approve/decline a purchase, wallaby customisation); conceived and proposed the gamification and personalisation features (customisable wallaby avatar, savings-milestone celebrations).
+
+**Other contributors:** [TheTrueJM](https://github.com/TheTrueJM), [Yetterko](https://github.com/Yetterko)
+
+---
+
 # WallaTrack
 
 **Your savings goal, at the moment you pay.** WallaTrack is a prototype feature for the Westpac app. Pixel-art wallabies, each one a projected future version of you, race towards your savings goal. When you're about to make a purchase, your wallaby pops up and shows how that purchase moves your goal date. You then decide whether to buy.
